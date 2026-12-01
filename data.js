@@ -15,7 +15,7 @@ window.PRODUCTS = [
   {
     name: "Ребриста керамічна ваза в стилі вабі-сабі",
     category: "vases", picture: "vase1",
-    photos: ["vaza-1.jpg", "vaza-2.jpg", "vaza-3.jpg"],
+    photos: ["vaza-1.png", "vaza-2.png", "vaza-3.png"],
     text: "Матова бежева кераміка з крученим ребристим візерунком і хвилястим горлом. Для квітів, сухоцвітів, вітальні чи столу."
   },
   {
